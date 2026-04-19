@@ -1,0 +1,13 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+Build/
+.vsconfig
+
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.tmp
